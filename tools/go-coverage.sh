@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+# coverage.sh
+set -euo pipefail
+
+mkdir -p ./user
+
+go test -coverpkg=./... -coverprofile=user/coverage.out ./...
+go tool cover -func=user/coverage.out
+go tool cover -html=user/coverage.out -o user/coverage.html
