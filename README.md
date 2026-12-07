@@ -2,7 +2,7 @@
 
 ![](docs/banner.avif)
 
-[![CI](https://github.com/tupinumboor/go-logger/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/tupinumboor/go-logger/actions/workflows/ci.yml)
+[![CI](https://github.com/tupinumboor/go-logger/actions/workflows/ci.yml/badge.svg)](https://github.com/tupinumboor/go-logger/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/tupinumboor/go-logger)](https://github.com/tupinumboor/go-logger/releases)
 [![MIT](https://img.shields.io/github/license/tupinumboor/go-logger)](LICENSE)
 
